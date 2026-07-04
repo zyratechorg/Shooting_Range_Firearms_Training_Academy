@@ -481,3 +481,4 @@ footer ul.list-unstyled a.text-white-50:hover {
 .btn-check:checked + .membership-card .text-muted {
   color: rgba(255, 255, 255, 0.8) !important;
 }
+.hover-underline:hover { text-decoration: underline !important; }
