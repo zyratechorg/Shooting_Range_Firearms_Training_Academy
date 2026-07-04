@@ -37,8 +37,15 @@
       </button>
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav mx-auto mb-2 mb-lg-0 fw-semibold text-uppercase" style="letter-spacing: 1px; font-size: 0.9rem;">
-          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="homeDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Home
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark border-secondary" aria-labelledby="homeDropdown">
+              <li><a class="dropdown-item" href="index.html">Home 1</a></li>
+              <li><a class="dropdown-item" href="home-2.html">Home 2</a></li>
+            </ul>
+          </li>
           <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
           <li class="nav-item"><a class="nav-link active" href="courses.html">Courses</a></li>
           <li class="nav-item"><a class="nav-link" href="membership.html">Membership</a></li>
@@ -50,7 +57,7 @@
         <div class="d-flex align-items-center gap-3">
           <a href="#" id="rtl-toggle" class="nav-link fw-bold">RTL</a>
           <a href="#" id="theme-toggle" class="nav-link fs-5"><i class="bi bi-moon-fill"></i></a>
-          <a href="login.html" class="nav-link fw-bold">Login</a>
+          <a href="login.html" class="nav-link fw-bold position-relative">Login<span class="position-absolute top-25 start-100 translate-middle p-1 bg-danger border border-light rounded-circle"><span class="visually-hidden">New</span></span></a>
           <a href="signup.html" class="btn btn-secondary btn-sm px-3">Join Now</a>
         </div>
       </div>
